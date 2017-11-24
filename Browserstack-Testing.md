@@ -1,4 +1,4 @@
-We use [BrowserStack](https://www.browserstack.com) for compatibility testing.  This can be problematic owing to the MoJ whitelist.  You can workaround this problem by enabling the Local Testing mode in the BrowswerStack window (look for the button below the `History` input), and then ticking the `Resolve all URLs through my network` checkbox in the `Local Testing` settings:
+We use [BrowserStack](https://www.browserstack.com) for compatibility testing.  This can be problematic owing to the MoJ whitelist, which is used to restrict access to the intranet.  You can workaround this problem by enabling the Local Testing mode in the BrowswerStack window (look for the button below the `History` input), and then ticking the `Resolve all URLs through my network` checkbox in the `Local Testing` settings:
 
 ![Browserstack example](https://github.com/ministryofjustice/intranet/wiki/browserstack-local.png)
 

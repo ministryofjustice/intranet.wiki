@@ -1,6 +1,6 @@
 We use [BrowserStack](https://www.browserstack.com) for compatibility testing.  This can be problematic owing to the MoJ whitelist.  You can workaround this problem by enabling the Local Testing mode in the BrowswerStack window (look for the button below the `History` input), and then ticking the `Resolve all URLs through my network` checkbox in the `Local Testing` settings:
 
-![Browserstack example](browserstack_local.png)
+![Browserstack example](./browserstack_local.png)
 
 This will ensure you can test `https://intranet.justice.gov.uk` using any network where it is whitelisted (i.e. it will work over the VPN as well). 
 

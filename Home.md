@@ -1,4 +1,5 @@
 ## Prerequisites
+*These instructions apply to the Clarity theme.
 
 **Completed Docker install done. Frontend instructions.** 
 

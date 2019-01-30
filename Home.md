@@ -1,7 +1,6 @@
 ## Prerequisites
 
-**Completed Docker install** this theme is designed to work with a preconfigured docker instance, please speak to someone on the intranet team if you need guidance on how to set that up. These instructions are for installing this theme only.
-**Wordpress configured to use the theme** This theme needs to be set to 'active' in the WordPress admin in order for you to be able to see it.
+**Completed Docker install done. Frontend instructions.** 
 
 ## Steps
   - Once the theme has been cloned, CD into the root of the theme.

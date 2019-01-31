@@ -1,5 +1,6 @@
 * [Home](Home)
-* Developer frontend guidance
+* Permissions
+* Frontend guidance
     * [General guidance](General-guidance)
     * [CSS guidance](CSS-guidance)
     * [HTML and PHP guidance](HTML-and-PHP-guidance)

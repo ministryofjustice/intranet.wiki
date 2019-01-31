@@ -1,6 +1,6 @@
 * [Home](Home)
 * Permissions
-    * [User roles](User roles)
+    * [User roles](user-roles)
 * Frontend guidance
     * [General guidance](General-guidance)
     * [CSS guidance](CSS-guidance)

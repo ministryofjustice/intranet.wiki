@@ -1,1 +1,1 @@
-*
+**These instructions apply to this repo's WP Clarity theme. The Parent theme mojintranet has been deprecated and we are in the process of removing it completely and using Clarity as the solo theme. 

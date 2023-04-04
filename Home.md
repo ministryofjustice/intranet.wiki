@@ -1,1 +1,1 @@
-Welcome to the intranet wiki. This covers helpful information regarding the maintenance of the site and it's functions.
+Welcome to the MoJ Intranet wiki. This covers helpful information regarding the maintenance of the site, and its functions.

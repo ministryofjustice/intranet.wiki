@@ -1,7 +1,7 @@
 The /src/components folder is where you will find most of the code for the site. Each component should have at least one of the following files:
 
 view.php - The component-specific view (PHP) for the component
-style.styl - The component-specific CSS file for the compoennt
+style.styl - The component-specific CSS file for the component
 script.js - The component-specific javascript for the component
 
 Each component, even if it is just a container for another component should also contain a component.json file formatting like so:
@@ -35,18 +35,14 @@ Each component, even if it is just a container for another component should also
    }
 ```
 
-There are two types of components, a standard component and a universal component. A universal component has the ability to be placed anywhere on the site and it will reconfigure itself to fit the parent container. A standard component should still be reusable but these are components which are designed for a limited number of specific places. Standard components should have their available parent components or layouts specified in the components.json file
+There are two types of components, a standard component and a universal component. A universal component can be placed anywhere on the site, and it will reconfigure itself to fit the parent container. A standard component should still be reusable, but remember these are components designed for a limited number of specific places. Standard components should have their available parent components or layouts specified in the components.json file
 
-Note: Do not label a component as universal unless you have thoroughly tested it.
+Note: Only label a component as universal if you have thoroughly tested it.
 
 ### To make a new component
 
-Although you can create a new component manually. The preferred (and easier) way is to use the 'ctgen' package.  To use it simply type `node ctgen` when in the root of the project folder. It will ask you a few questions and then automatically generate your component for you. It will even update the component register.
+Although you can create a new component manually, the preferred (and easier) way is to use the 'ctgen' package.  To use it, type `node ctgen` when in the root of the project folder. It will ask you a few questions and automatically generate your component. It will even update the component register.
 
-Once the component is generated, you will find it in /src/components/c-[component-name], you will then be able to add your own files and content.
+Once the component is generated, you will find it in `/src/components/c-[component-name]`; add your files and content to this directory.
 
-Ideally the component.json file would contain both a link to a page the component can be found and a link to a screenshot that illustrates what it looks like. This makes it easier for anyone working on it to identify it quickly. If the component is brand new then perhaps link to a wireframe instead.
-
-We use Google Drive to store links to screenshots. The process has been documented in the video below:
-
-![How to copy link](https://lh3.googleusercontent.com/QEwPWCEcN9cTlpO5NZa_4LSTix4NNxozyKZlt3Z6C9wPJKbNhMa4rFhQoeJpyDF0ESYL3uOv48IGXiAQQUlD=w2572-h1428)
+Ideally, the component.json file would contain both a link to a page the component can be found and a link to a screenshot that illustrates what it looks like. This makes it easier for anyone working on it to identify it quickly. If the component is brand new, link to a wireframe instead.

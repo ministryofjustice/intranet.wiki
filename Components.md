@@ -1,10 +1,10 @@
-The /src/components folder is where you will find most of the code for the site. Each component should have at least one of the following files:
+The `/web/apps/themes/clarity/src/components` directory is where you will find most of the code for the site. Each component should have the following files:
 
 view.php - The component-specific view (PHP) for the component
 style.styl - The component-specific CSS file for the component
 script.js - The component-specific javascript for the component
 
-Each component, even if it is just a container for another component should also contain a component.json file formatting like so:
+Each component, even if it is just a container for another component, should also contain a component.json file formatting like so:
 
 ```json
     {
@@ -35,7 +35,7 @@ Each component, even if it is just a container for another component should also
    }
 ```
 
-There are two types of components, a standard component and a universal component. A universal component can be placed anywhere on the site, and it will reconfigure itself to fit the parent container. A standard component should still be reusable, but remember these are components designed for a limited number of specific places. Standard components should have their available parent components or layouts specified in the components.json file
+There are two types of components, a standard component and a universal component. A universal component can be placed anywhere on the site, and it will reconfigure itself to fit the parent container. A standard component should still be reusable, but remember; these are components designed for a limited number of specific places. Standard components should have their available parent components or layouts specified in the components.json file.
 
 Note: Only label a component as universal if you have thoroughly tested it.
 

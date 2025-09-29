@@ -1,4 +1,4 @@
-The `/web/apps/themes/clarity/src/components` directory is where you will find most of the code for the site. Each component should have the following files:
+The `/public/apps/themes/clarity/src/components` directory is where you will find most of the code for the site. Each component should have the following files:
 
 view.php - The component-specific view (PHP) for the component
 style.styl - The component-specific CSS file for the component
